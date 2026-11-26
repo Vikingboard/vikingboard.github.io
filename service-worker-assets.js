@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "AcOEkxZb-rtVfyb67",
+  "version": "db9Sg07A-ZXW+F4Th",
   "assets": [
     {
       "hash": "sha256-GBLrRiFw2ndDlWGpkX1ZKA2z9uMpcvxHpeuUtmS5Pto=",
@@ -150,8 +150,8 @@ self.assetsManifest = {
       "url": "_framework/System.Net.Primitives.lt870ub8vp.wasm"
     },
     {
-      "hash": "sha256-/p1LuB5AVvplPc9nb+84izG5O/Pkdoow0cYryM+rxOQ=",
-      "url": "_framework/System.Private.CoreLib.a583i47ww4.wasm"
+      "hash": "sha256-sFhlSqqLOlgyYFHXgYMl5AiLmp/J0cud7CLWkaVzPAk=",
+      "url": "_framework/System.Private.CoreLib.w48a5rmxdc.wasm"
     },
     {
       "hash": "sha256-+quTuZjLUT2kjPlhTvbwPDFio06CyxzwRlbkfs8hcak=",
@@ -170,8 +170,8 @@ self.assetsManifest = {
       "url": "_framework/System.Runtime.Numerics.bxchy9uv4y.wasm"
     },
     {
-      "hash": "sha256-mRqZNRVCcj9NIxbLo5T6kbPB+GiAQXhjiFDc/je9mug=",
-      "url": "_framework/System.Runtime.xadhtclavf.wasm"
+      "hash": "sha256-WPrCquMiGZJYXdv9sgY3Kj/YnvWBjVZyg9OGjHsnqxA=",
+      "url": "_framework/System.Runtime.sbjik9b7co.wasm"
     },
     {
       "hash": "sha256-JRyMpBjBfFKB1/g2YOKtiLGB1RbQJ8eFUFDxu49AJ8A=",
@@ -194,24 +194,24 @@ self.assetsManifest = {
       "url": "_framework/System.Threading.xr3f3zqnpw.wasm"
     },
     {
-      "hash": "sha256-m6TKkKUrgaq7oZm0n5itaFlnAfZ02/W9b2Vi+jaTSGI=",
-      "url": "_framework/ValheimAchievementTracker.Web.pbgndrvlmh.wasm"
+      "hash": "sha256-FEoqECgrYnYzMthK5ymsfChJDjf/Cq5Qnp8dO1dcGec=",
+      "url": "_framework/ValheimAchievementTracker.Web.g1qdpn1wg1.wasm"
     },
     {
-      "hash": "sha256-7rDqaQzCVsgHB2LWY1+bHr+B58rPRSIRW9O9Uwd66ys=",
-      "url": "_framework/ValheimSave.Core.mqjgdj1i84.wasm"
+      "hash": "sha256-Nqru6s/WCAcYvyvUV1yiUQGj6CG1N0GeNL8tiCOEygg=",
+      "url": "_framework/ValheimSave.Core.yd4k74emqz.wasm"
     },
     {
       "hash": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
       "url": "_framework/blazor.webassembly.w3qd1tpl0e.js"
     },
     {
-      "hash": "sha256-bXch9rI0jQ+tEBh2Phg+76Idc58bIpOWzW2Vw9jaDv0=",
-      "url": "_framework/dotnet.f9obd7xeeu.js"
+      "hash": "sha256-F2TG8ooZI9BO3Xbwl3HfDxBAsvZNm1NhpuLQf983lCs=",
+      "url": "_framework/dotnet.fmjrgu4p5h.js"
     },
     {
-      "hash": "sha256-KSzbzAcpeBX3qTneJ9Q/dMmcl43B6Q19I23tjhk4qJE=",
-      "url": "_framework/dotnet.native.b7l2wf4ckd.wasm"
+      "hash": "sha256-GNa4uxxIPpqeOwccEhyH7tPZRup6Kl3jRZ4JdiFqNOA=",
+      "url": "_framework/dotnet.native.gmccvsrty9.wasm"
     },
     {
       "hash": "sha256-oeLlCFKrFUTpY3tr7btUeo6qCzFilzMnFJ4LO0W+O9c=",
@@ -898,63 +898,327 @@ self.assetsManifest = {
       "url": "data/1.0.21/loc/ukrainian.json"
     },
     {
-      "hash": "sha256-B9UV2mv6yPZxkdMRCXAjfilyoLbXYroZdgbUP/C50ls=",
+      "hash": "sha256-u4rZaHPHxUl9ljBI4wIqXRxuEwmYq+s6OW4GGwXqCyA=",
+      "url": "data/1.0.30/gamedata.json"
+    },
+    {
+      "hash": "sha256-1eIXszNCWYmFpwy2rs22CaSRkbk2BoFWD6uBoMkymy8=",
+      "url": "data/1.0.30/loc/abenaki.json"
+    },
+    {
+      "hash": "sha256-WqgKtvPy0MCelteGUcWLGdJ10jIHXODjZXxpo2VJ548=",
+      "url": "data/1.0.30/loc/bulgarian.json"
+    },
+    {
+      "hash": "sha256-/AhlgeNVh1HN0RchmxF/zDmFztlX91Aq5tNjfqKkS80=",
+      "url": "data/1.0.30/loc/chinese.json"
+    },
+    {
+      "hash": "sha256-bdfHaYUeYHB4SrM7//U6xEhP9Nqi9+MRU8EgnIaDpE0=",
+      "url": "data/1.0.30/loc/chinese_trad.json"
+    },
+    {
+      "hash": "sha256-/gppRbkjrIgQZRQPQGDxNL5EKIsD3G4TsFCEn8JtLWw=",
+      "url": "data/1.0.30/loc/croatian.json"
+    },
+    {
+      "hash": "sha256-ldQAk8Foxk1yR95vnmH/5Wr/LCGrlKKcd/XumoIm/08=",
+      "url": "data/1.0.30/loc/czech.json"
+    },
+    {
+      "hash": "sha256-CcRgIO3jIMjOgIt33v3TF3YHjX6dc23I3rXoANk0T8E=",
+      "url": "data/1.0.30/loc/danish.json"
+    },
+    {
+      "hash": "sha256-/VW9c23kjZfsPNIk0VxUyXoAEpNj4NfxfpwyBQEJfjg=",
+      "url": "data/1.0.30/loc/dutch.json"
+    },
+    {
+      "hash": "sha256-wAybz+3K387xxE8xoisqBtWhi0SKP9aLGkZhu3kQovY=",
+      "url": "data/1.0.30/loc/english.json"
+    },
+    {
+      "hash": "sha256-uyxrqg9o7ZM0PudI3tuMu730SzRNZ++gx4lX5T2bxWQ=",
+      "url": "data/1.0.30/loc/finnish.json"
+    },
+    {
+      "hash": "sha256-5GZUVVjm2VcP8PUsnruTuY3yKomzbAiYw5AsyAqCb80=",
+      "url": "data/1.0.30/loc/french.json"
+    },
+    {
+      "hash": "sha256-laEGDGYd7taE92tV/UzluOlj0NnN1SH+P4h68rPTKyY=",
+      "url": "data/1.0.30/loc/georgian.json"
+    },
+    {
+      "hash": "sha256-l8P9x9EyGJcM4LHPLnpvxnBVQYpqvPXp2pTk41zfREw=",
+      "url": "data/1.0.30/loc/german.json"
+    },
+    {
+      "hash": "sha256-Eu6FaZBj2JAOAzmeXTnL65PHCaurDsOIfRJ0y7Li7ec=",
+      "url": "data/1.0.30/loc/hungarian.json"
+    },
+    {
+      "hash": "sha256-n8BhWquTel2hCZhDRdcc6GiCg7Ei3W9lobhAuVGleJA=",
+      "url": "data/1.0.30/loc/icelandic.json"
+    },
+    {
+      "hash": "sha256-1Wnud2PWbECfDFT0Dxhl5WP8T+0I4dcu9BWGcKj6WJU=",
+      "url": "data/1.0.30/loc/italian.json"
+    },
+    {
+      "hash": "sha256-MZ3d1lHWSCqlqsnMhKKhRjbgLwfqKt2e6n4BDT60P+Y=",
+      "url": "data/1.0.30/loc/japanese.json"
+    },
+    {
+      "hash": "sha256-2xN4tQlvlDYn9IXnAObO1K+z26MdlOe9R3GAeAARLI0=",
+      "url": "data/1.0.30/loc/korean.json"
+    },
+    {
+      "hash": "sha256-eeoF/WpJK9+/QrTOCzIdW885AZVOt2knJNplu0276z0=",
+      "url": "data/1.0.30/loc/latvian.json"
+    },
+    {
+      "hash": "sha256-J7HVZgGQnLyju+iutEqW2yW+UbW4oCbF6tY/uSKilrk=",
+      "url": "data/1.0.30/loc/lithuanian.json"
+    },
+    {
+      "hash": "sha256-09E5UR7m7FSjojJFKoZ28XVDvazM76gsIW1/chjgIBc=",
+      "url": "data/1.0.30/loc/norwegian.json"
+    },
+    {
+      "hash": "sha256-Wu7CXLcRZAagegZIqn+hQ0/vgLWA4HJ1GAlfQDXbZ14=",
+      "url": "data/1.0.30/loc/polish.json"
+    },
+    {
+      "hash": "sha256-RTFq01cxvMY3dWyrEMHoQC8deuNUkk+3wIFLVIVj6CA=",
+      "url": "data/1.0.30/loc/portuguese_brazilian.json"
+    },
+    {
+      "hash": "sha256-1pT7SS5sixp9x97BPk1PYeCcu7Hr3ajX4V59I0NxioM=",
+      "url": "data/1.0.30/loc/portuguese_european.json"
+    },
+    {
+      "hash": "sha256-ggMrr6Um4Y4DI1g09X2+r4McdOatv7UZFXPUYmr3/ro=",
+      "url": "data/1.0.30/loc/romanian.json"
+    },
+    {
+      "hash": "sha256-YoFxHamyTbzX9lLLYyEUt5gmrzLi7N1YjF2RNrMT8SQ=",
+      "url": "data/1.0.30/loc/russian.json"
+    },
+    {
+      "hash": "sha256-xO6LhJe+cqrLfIuVrimTtD94+mnN4lMzF2qOSOX1qTU=",
+      "url": "data/1.0.30/loc/slovak.json"
+    },
+    {
+      "hash": "sha256-I7FWkhV3CPY+8LOMjUL0De0W/86oVk9lgYA5UcZinI8=",
+      "url": "data/1.0.30/loc/spanish.json"
+    },
+    {
+      "hash": "sha256-RwECvjixnTT3dBMnG1x76w53FYqD9a4nEApGRtdwkk0=",
+      "url": "data/1.0.30/loc/swedish.json"
+    },
+    {
+      "hash": "sha256-s1NbOFGa9lBCHg6OW5MsSP+mMh0oYgz8lFht/N1z1Lc=",
+      "url": "data/1.0.30/loc/thai.json"
+    },
+    {
+      "hash": "sha256-b/Yam7nuQDt8mDmdUef7X1CkTK++2jMiejvBDH2mSRo=",
+      "url": "data/1.0.30/loc/turkish.json"
+    },
+    {
+      "hash": "sha256-Q8k2O+mtzyKS9PxKbPah5siGiOkMwF/07gbrDcVEUtA=",
+      "url": "data/1.0.30/loc/ukrainian.json"
+    },
+    {
+      "hash": "sha256-WJ0lxx8b+0QiMF5DE/FkXdjS5gFGywby0iRcS4yu5AM=",
+      "url": "data/1.0.31/gamedata.json"
+    },
+    {
+      "hash": "sha256-1eIXszNCWYmFpwy2rs22CaSRkbk2BoFWD6uBoMkymy8=",
+      "url": "data/1.0.31/loc/abenaki.json"
+    },
+    {
+      "hash": "sha256-WqgKtvPy0MCelteGUcWLGdJ10jIHXODjZXxpo2VJ548=",
+      "url": "data/1.0.31/loc/bulgarian.json"
+    },
+    {
+      "hash": "sha256-/AhlgeNVh1HN0RchmxF/zDmFztlX91Aq5tNjfqKkS80=",
+      "url": "data/1.0.31/loc/chinese.json"
+    },
+    {
+      "hash": "sha256-bdfHaYUeYHB4SrM7//U6xEhP9Nqi9+MRU8EgnIaDpE0=",
+      "url": "data/1.0.31/loc/chinese_trad.json"
+    },
+    {
+      "hash": "sha256-/gppRbkjrIgQZRQPQGDxNL5EKIsD3G4TsFCEn8JtLWw=",
+      "url": "data/1.0.31/loc/croatian.json"
+    },
+    {
+      "hash": "sha256-ldQAk8Foxk1yR95vnmH/5Wr/LCGrlKKcd/XumoIm/08=",
+      "url": "data/1.0.31/loc/czech.json"
+    },
+    {
+      "hash": "sha256-CcRgIO3jIMjOgIt33v3TF3YHjX6dc23I3rXoANk0T8E=",
+      "url": "data/1.0.31/loc/danish.json"
+    },
+    {
+      "hash": "sha256-/VW9c23kjZfsPNIk0VxUyXoAEpNj4NfxfpwyBQEJfjg=",
+      "url": "data/1.0.31/loc/dutch.json"
+    },
+    {
+      "hash": "sha256-wAybz+3K387xxE8xoisqBtWhi0SKP9aLGkZhu3kQovY=",
+      "url": "data/1.0.31/loc/english.json"
+    },
+    {
+      "hash": "sha256-uyxrqg9o7ZM0PudI3tuMu730SzRNZ++gx4lX5T2bxWQ=",
+      "url": "data/1.0.31/loc/finnish.json"
+    },
+    {
+      "hash": "sha256-5GZUVVjm2VcP8PUsnruTuY3yKomzbAiYw5AsyAqCb80=",
+      "url": "data/1.0.31/loc/french.json"
+    },
+    {
+      "hash": "sha256-laEGDGYd7taE92tV/UzluOlj0NnN1SH+P4h68rPTKyY=",
+      "url": "data/1.0.31/loc/georgian.json"
+    },
+    {
+      "hash": "sha256-l8P9x9EyGJcM4LHPLnpvxnBVQYpqvPXp2pTk41zfREw=",
+      "url": "data/1.0.31/loc/german.json"
+    },
+    {
+      "hash": "sha256-Eu6FaZBj2JAOAzmeXTnL65PHCaurDsOIfRJ0y7Li7ec=",
+      "url": "data/1.0.31/loc/hungarian.json"
+    },
+    {
+      "hash": "sha256-n8BhWquTel2hCZhDRdcc6GiCg7Ei3W9lobhAuVGleJA=",
+      "url": "data/1.0.31/loc/icelandic.json"
+    },
+    {
+      "hash": "sha256-1Wnud2PWbECfDFT0Dxhl5WP8T+0I4dcu9BWGcKj6WJU=",
+      "url": "data/1.0.31/loc/italian.json"
+    },
+    {
+      "hash": "sha256-MZ3d1lHWSCqlqsnMhKKhRjbgLwfqKt2e6n4BDT60P+Y=",
+      "url": "data/1.0.31/loc/japanese.json"
+    },
+    {
+      "hash": "sha256-2xN4tQlvlDYn9IXnAObO1K+z26MdlOe9R3GAeAARLI0=",
+      "url": "data/1.0.31/loc/korean.json"
+    },
+    {
+      "hash": "sha256-eeoF/WpJK9+/QrTOCzIdW885AZVOt2knJNplu0276z0=",
+      "url": "data/1.0.31/loc/latvian.json"
+    },
+    {
+      "hash": "sha256-J7HVZgGQnLyju+iutEqW2yW+UbW4oCbF6tY/uSKilrk=",
+      "url": "data/1.0.31/loc/lithuanian.json"
+    },
+    {
+      "hash": "sha256-09E5UR7m7FSjojJFKoZ28XVDvazM76gsIW1/chjgIBc=",
+      "url": "data/1.0.31/loc/norwegian.json"
+    },
+    {
+      "hash": "sha256-Wu7CXLcRZAagegZIqn+hQ0/vgLWA4HJ1GAlfQDXbZ14=",
+      "url": "data/1.0.31/loc/polish.json"
+    },
+    {
+      "hash": "sha256-RTFq01cxvMY3dWyrEMHoQC8deuNUkk+3wIFLVIVj6CA=",
+      "url": "data/1.0.31/loc/portuguese_brazilian.json"
+    },
+    {
+      "hash": "sha256-1pT7SS5sixp9x97BPk1PYeCcu7Hr3ajX4V59I0NxioM=",
+      "url": "data/1.0.31/loc/portuguese_european.json"
+    },
+    {
+      "hash": "sha256-ggMrr6Um4Y4DI1g09X2+r4McdOatv7UZFXPUYmr3/ro=",
+      "url": "data/1.0.31/loc/romanian.json"
+    },
+    {
+      "hash": "sha256-YoFxHamyTbzX9lLLYyEUt5gmrzLi7N1YjF2RNrMT8SQ=",
+      "url": "data/1.0.31/loc/russian.json"
+    },
+    {
+      "hash": "sha256-xO6LhJe+cqrLfIuVrimTtD94+mnN4lMzF2qOSOX1qTU=",
+      "url": "data/1.0.31/loc/slovak.json"
+    },
+    {
+      "hash": "sha256-I7FWkhV3CPY+8LOMjUL0De0W/86oVk9lgYA5UcZinI8=",
+      "url": "data/1.0.31/loc/spanish.json"
+    },
+    {
+      "hash": "sha256-RwECvjixnTT3dBMnG1x76w53FYqD9a4nEApGRtdwkk0=",
+      "url": "data/1.0.31/loc/swedish.json"
+    },
+    {
+      "hash": "sha256-s1NbOFGa9lBCHg6OW5MsSP+mMh0oYgz8lFht/N1z1Lc=",
+      "url": "data/1.0.31/loc/thai.json"
+    },
+    {
+      "hash": "sha256-b/Yam7nuQDt8mDmdUef7X1CkTK++2jMiejvBDH2mSRo=",
+      "url": "data/1.0.31/loc/turkish.json"
+    },
+    {
+      "hash": "sha256-Q8k2O+mtzyKS9PxKbPah5siGiOkMwF/07gbrDcVEUtA=",
+      "url": "data/1.0.31/loc/ukrainian.json"
+    },
+    {
+      "hash": "sha256-qWHLwzFFUNtT6RN71Xh8/OdxFJapLJL3jtiTiBcDQJs=",
       "url": "data/versions.json"
     },
     {
-      "hash": "sha256-+wpVyeykeqUiMcSQ/lbhc53YyUV5444abbvonR2lDtE=",
+      "hash": "sha256-ZZPAxtNZD65ddpYbKb4r/pXMpmmcSroyNMPvUSYz29U=",
       "url": "i18n/chinese.json"
     },
     {
-      "hash": "sha256-9hHNptw7JzhzH641owFSMGW8liJgAd5xBHDfj8SdN2U=",
+      "hash": "sha256-N+cqDN2nPGktn9Cnz3ByTQG+LfBrgy6IQzadVHhE+DE=",
       "url": "i18n/chinese_trad.json"
     },
     {
-      "hash": "sha256-6TU1TV7xnc0UOtO3ZdZ78OUz8vffnWnFBNLclYkaGjE=",
+      "hash": "sha256-ESYW+1317Pajmi9ikilZBEGNDR71yWI/vVGBlf9oUuU=",
       "url": "i18n/english.json"
     },
     {
-      "hash": "sha256-Bc8svkQ9Q7z/gMXvnv/JwfSYJYBoIc1IoaOFSjUrcb4=",
+      "hash": "sha256-dvlqbclQQgYSRWxrFEWKRihcPmntBBUQbeXZNjcsigI=",
       "url": "i18n/french.json"
     },
     {
-      "hash": "sha256-vumAA6RifBA1LZ07JCxlyQM9Chn7Sni9ej6/t+GGGdM=",
+      "hash": "sha256-mJg5QuOGQRuk+JUBdK6T1MupWA0P986uA7OtnoU0mnA=",
       "url": "i18n/german.json"
     },
     {
-      "hash": "sha256-ThBalwe72xblCXPyd3oaw5uvzK9fORnxMKCi1rzqsKc=",
+      "hash": "sha256-2Yy0L62LP/pS9ax3AHWsCmd7yCKTAhO/Aj2jhHSLMkg=",
       "url": "i18n/hungarian.json"
     },
     {
-      "hash": "sha256-JaSn91V+jUzVjSsIPQ1r/rnZzDjfOqPstM09wb/7yQ4=",
+      "hash": "sha256-hqYvvvJnipDfPZmCvDG8LmtNLahzQmR9CXy1J/bDCL4=",
       "url": "i18n/italian.json"
     },
     {
-      "hash": "sha256-CRNF4I45XXYX1AkuD95EoaalunYYiQx1nQU5YysGCAU=",
+      "hash": "sha256-3wMY9fOwAFeEhD+CnrmYIcJKe7RvLBjQKP0AP1oaaRo=",
       "url": "i18n/japanese.json"
     },
     {
-      "hash": "sha256-eo6tgkaJnoSz0mdszifrLOQSnQSCTUd4LrbD7qkPgNk=",
+      "hash": "sha256-QjcwJd4NIjTdvn0AWRx1hpw5Np63ZAo1mtoUUw8QCSc=",
       "url": "i18n/korean.json"
     },
     {
-      "hash": "sha256-9X4+6xO8eP/+90qdak61AnblhxxgUaFnSnmn+XYuS3k=",
+      "hash": "sha256-Xh07hAuTEekC2k10Cf0hwX13r7yU3l2F0jLn3Ni0gJo=",
       "url": "i18n/polish.json"
     },
     {
-      "hash": "sha256-puCO2QoI02tTkHupGXMMtiYBgKTXVhcXRQEN9jc0OZM=",
+      "hash": "sha256-+mOrBuux1Qz8KIigC6BIueUgHyryKIK6D5JBg+wtYw4=",
       "url": "i18n/portuguese_brazilian.json"
     },
     {
-      "hash": "sha256-sqsU5Z9x9NYI7Mk4dMTSMycg9qoeo/5GeMK3Fr0CCk8=",
+      "hash": "sha256-7JiTOktJqg9A+nfQpVJejm5dvQTqEocpqIQqTSE+uTI=",
       "url": "i18n/russian.json"
     },
     {
-      "hash": "sha256-hTZPgRKsSaQPTIeuP0HPDhlZpXehI3lYgA433RjF3AU=",
+      "hash": "sha256-hkKMcK+QmYdF31Xj/T2b+Gq2UDMGd6BNhms2k3LA03k=",
       "url": "i18n/spanish.json"
     },
     {
-      "hash": "sha256-gzk0ME+k2lDwZMhJ5q+iar4EBRY/mT/sZp+duLciXNQ=",
+      "hash": "sha256-y9/+yDHa1z2ajgm8/Z1CnzhwyInL9wBuEHi3Rkwv7Ko=",
       "url": "i18n/turkish.json"
     },
     {
@@ -970,7 +1234,7 @@ self.assetsManifest = {
       "url": "icon.svg"
     },
     {
-      "hash": "sha256-rtVfyb674wnbMmiCi7qx566Lm6UfVoAYxx2oFoRpLVA=",
+      "hash": "sha256-ZXW+F4ThQCO701Y+oiJdqxXNZJpkln9yszVJRnBDkKk=",
       "url": "index.html"
     },
     {
